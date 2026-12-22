@@ -6,5 +6,6 @@
 #include <math.h> 
 
 int func(double *arr, int len);
+int read_arr(double **arr, int *len);
 
 #endif
